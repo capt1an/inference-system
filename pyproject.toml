@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inference-system"
+version = "0.1.0"
+description = "A simple inference system with Engine, Worker, Scheduler"
+readme = "README.md"
+authors = [
+    { name = "ycy", email = "3165278325@qq.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "transformers"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

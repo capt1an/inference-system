@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+*.egg-info/
+
+# IDE configs
+.vscode/
+.idea/
+
+# Logs / cache
+*.log
+.cache/
+ray_results/

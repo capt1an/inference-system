@@ -1,0 +1,27 @@
+==================== 测试 1: 非流式请求 ====================
+
+请求内容:
+{
+  "prompt": "The sun is shining and the birds are",
+  "max_tokens": 50,
+  "temperature": 0.8,
+  "stream": false
+}
+
+模型响应:
+The sun is shining and the birds are singing. The weather is perfect to go outside and enjoy your home or garden. But, there is one thing that you need to consider – your roof. A leaking roof can make you feel uncomfortable when you are trying to enjoy your backyard.
+What makes
+
+==================== 测试 2: 流式请求 ====================
+
+请求内容:
+{
+  "prompt": "Once upon a time, in a land far, far away, there was",
+  "max_tokens": 60,
+  "temperature": 0.7,
+  "stream": true
+}
+
+模型最终响应:
+Once upon a time, in a land far, far away, there was a king who loved everything in life except for one thing: his wife. The king was a very kind man, and he loved his wife very much, but he just couldn't stand her. She was always messy and untidy, and she never did anything right. The king was so tired of
+
